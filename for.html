@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula for</title>
+</head>
+
+<body>
+    <h1>For</h1>
+    <p>Tabuada com For</p>
+    <input type="text" id="numero" placeholder="Digite um número">
+    <button type="button" id="buttonCalcular">Calcular</button>
+    <p id="resultado"></p>
+
+
+    <script>
+
+        addEventListener("click", function (buttonCalcular) {
+            document.getElementById("resultado").innerHTML = "";
+            const multiplicando = document.getElementById("numero").value;
+
+            for (let i = 1; i < 11; i++) {  
+                document.getElementById("resultado").innerHTML +=  + multiplicando * i + "<br>";
+            };
+        });
+    </script>
+</body>
+
+</html>
